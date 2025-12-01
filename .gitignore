@@ -1,0 +1,32 @@
+# OS System Files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+
+# Gradle / Java
+.gradle/
+build/
+out/
+bin/
+gradle/wrapper/gradle-wrapper.jar
+
+# Node.js / Frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+.env.local
+.env.*.local
+
+# Logs
+*.log
